@@ -1,0 +1,239 @@
+:root {
+  --bg: #f9f9f9; --fg: #222;
+  --primary: #2e7d32; --secondary: #795548;
+}
+
+body {
+  margin:0; padding:0; font-family:'Segoe UI', sans-serif;
+  background:#f9f9f9; color:#222; scroll-behavior:smooth;
+  padding-top: 80px;
+}
+
+h1,h4 { color: #faf0f0; }
+
+/* Header & Navigation */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #2E7D32; /* Green */
+  color: white;
+  z-index: 999;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+header nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-links li a {
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #000;
+}
+
+.nav-links a { color:#fff; text-decoration:none; transition:color .3s; }
+.nav-links a:hover { color:var(--secondary); }
+.menu-toggle { display:none; font-size:1.5rem; cursor:pointer; }
+@media(max-width:768px){
+  .nav-links { flex-direction:column; display:none;
+    background:var(--primary); position:absolute; top:60px; right:20px; padding:20px;
+  }
+  .nav-links.active{display:flex;}
+  .menu-toggle{display:block;}
+}
+
+
+/* Theme Button & Language Switch */
+.top-controls {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.language-toggle {
+  background-color: white;
+  border-radius: 20px;
+  padding: 5px 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  display: flex;
+  gap: 5px;
+}
+
+.language-toggle button {
+  border: none;
+  background: transparent;
+  font-weight: bold;
+  color: #2E7D32;
+  cursor: pointer;
+}
+
+.logo {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* about*/
+.about-section .container {
+  max-width: 900px;
+  margin: auto;
+  background: #ffffffee;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.about-section h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2.4em;
+  color: #2c3e50;
+}
+
+.about-section p {
+  font-size: 1.1em;
+  line-height: 1.7em;
+  margin-bottom: 20px;
+}
+.founder-card {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.founder-name {
+  margin-top: 15px;
+  font-size: 1.4em;
+  font-weight: bold;
+  color: #1b5e20;
+}
+
+.founder-title {
+  font-size: 1em;
+  color: #555;
+}
+
+.founder-section {
+  padding: 80px 20px;
+  background-color: #e8f5e9;
+  color: #2c3e50;
+}
+
+.founder-section .container {
+  max-width: 900px;
+  margin: auto;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.founder-section h2 {
+  text-align: center;
+  font-size: 2em;
+  margin-bottom: 25px;
+  color: #1b5e20;
+}
+
+.founder-section p {
+  font-size: 1.1em;
+  line-height: 1.7em;
+  margin-bottom: 15px;
+}
+
+
+/* Hero */
+.hero {
+  background:url('https://psgroup.in/blog/wp-content/uploads/2020/11/banner-1.jpg') center/cover no-repeat;
+  text-align:center; padding:100px 20px; position:relative;
+  padding-top: 100px; /* adjust as per header height */
+}
+.hero::before {
+  content:""; position:absolute;top:0;left:0;width:100%;height:100%;
+  background:rgba(0,0,0,0.4); z-index:1;
+}
+.hero-text { position:relative; z-index:2; animation:fadeInUp .8s ease forwards; opacity:0; }
+.hero-text h1{font-size:2.8rem;margin-bottom:1rem;}
+.hero-text p{font-size:1.2rem;margin-bottom:1.5rem;}
+.hero-text button {
+  padding:10px 25px; background:var(--secondary); border:none; cursor:pointer;
+  color:#fff; border-radius:5px;
+}
+
+
+/* Sections Uniform Styling */
+section { padding:60px 20px; text-align:center; }
+#services { background:#dcedc8; }
+#projects { background:#efebe9; }
+#blog { background:#fff3e0; }
+#downloads { background:#e8f5e9; }
+#testimonials { background:#f1f8e9; }
+#contact { background:#fff; }
+
+/* Cards & Grid */
+.service-cards, .product-grid, .blog-grid { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; }
+.card, .product-card, .blog-post { background:var(--bg); padding:20px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1); transition:transform .3s; }
+.card:hover, .product-card:hover, .blog-post:hover { transform:translateY(-5px); }
+.product-card { width:280px; height:520px; flex-direction:column; display:flex; align-items:center; justify-content:flex-start; }
+.product-card img { width:100%; max-width:220px; height:150px; object-fit:contain; border-radius:5px; }
+.product-card iframe { width:100%; max-width:220px; height:150px; margin-top:10px; border-radius:5px; }
+.blog-post { width:280px; text-align:left; }
+.blog-post h3 { color:var(--primary); }
+.blog-post a { color:var(--secondary); text-decoration:underline; }
+
+/* Downloads List */
+#downloads ul { list-style:none; padding:0; max-width:600px; margin:auto; }
+#downloads li { margin:10px 0; }
+#downloads a { font-weight:bold; color:var(--primary); }
+
+/* Testimonials */
+.testimonial-slider { max-width:700px; margin:auto; display:flex; flex-direction:column; gap:20px; }
+.testimonial { padding:20px; border-radius:10px; background:var(--accent); }
+.testimonial p { font-style:italic; }
+
+/* Contact & Map */
+.map-container { max-width:800px; margin:auto; border-radius:8px; overflow:hidden; }
+form { max-width:500px; margin:30px auto; display:flex; flex-direction:column; gap:10px; }
+form input, form textarea { padding:10px; border-radius:5px; border:1px solid #ccc; }
+form button { background:var(--primary); color:#fff; padding:12px; border:none; cursor:pointer; }
+
+/* Floating Buttons */
+.whatsapp-btn, .call-btn {
+  position:fixed; bottom:20px; border-radius:50%; color:#fff;
+  padding:12px; font-size:22px; text-decoration:none; z-index:1000;
+}
+.whatsapp-btn { right:70px; background:#25d366; }
+.call-btn { right:20px; background:#4caf50; }
+
+/* Animations */
+@keyframes fadeInUp { from{ opacity:0; transform:translateY(30px);} to{opacity:1; transform:translateY(0);} }
+@keyframes fadeSlide { from{opacity:0; transform:translateX(-20px);} to{opacity:1; transform:translateX(0);} }
+
+/* Responsive */
+@media(max-width:768px){
+  .product-grid, .service-cards, .blog-grid { flex-direction:column; align-items:center; }
+}

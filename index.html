@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Neev Infra Solutions</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+</head>
+<body>
+
+<!-- TOGGLE GROUP -->
+<!-- TOP RIGHT CONTROLS -->
+<div class="top-controls">
+  <div class="language-toggle">
+    <button>EN</button>
+    <button>HI</button>
+  </div>
+</div>
+
+
+  <!-- HEADER -->
+ <header>
+  <div class="logo">Neev Infra Solutions</div>
+  <nav>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+  </nav>
+</header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Your Construction Partner</h1>
+      <h4>Precision. Durability. Trust.</h4>
+      <button onclick="scrollToSection('contact')">Get In Touch</button>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" data-aos="fade-right">
+    <h2>Our Services</h2>
+    <div class="service-cards">
+      <div class="card" data-aos="zoom-in" data-aos-delay="100">
+        <h3>Residential Projects</h3>
+        <p>Eco-friendly homes built with excellence.</p>
+      </div>
+      <div class="card" data-aos="zoom-in" data-aos-delay="200">
+        <h3>Commercial Spaces</h3>
+        <p>Durable and efficient spaces for business growth.</p>
+      </div>
+      <div class="card" data-aos="zoom-in" data-aos-delay="300">
+        <h3>Consulting</h3>
+        <p>Expert infrastructure & procurement guidance.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="projects" data-aos="fade-left">
+    <h2>Our Products</h2>
+    <div class="product-grid">
+      <div class="product-card" data-aos="flip-up" data-aos-delay="100">
+        <img src="https://media.fischer.group/v7/_pim-media-prod_/Product%20Pictures/Product%20Pictures%20Big%20fischer/W1_P_G_FIS-EM-PLUS-CGI_F_SALL_AQQ_V1.jpg" alt="Chemical Fasteners">
+        <h3>Chemical Fasteners</h3>
+        <p>Strong chemical anchors for critical fixings.</p>
+        <a href="chemical_fasteners_brochure.pdf" download>📄 Download Brochure</a>
+        <iframe src="https://www.youtube.com/embed/k7z6BOAykXg" allowfullscreen></iframe>
+      </div>
+      <div class="product-card" data-aos="flip-up" data-aos-delay="200">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQi6k52BjaFBwzixJWAoZ8rll92QPW-NalThA&s" alt="Rawlplugs">
+        <h3>Rawlplugs</h3>
+        <p>Trusted plugs for secure attachments.</p>
+        <a href="rawlplugs_brochure.pdf" download>📄 Download Brochure</a>
+        <iframe src="https://www.youtube.com/embed/OJd84svkbN4" allowfullscreen></iframe>
+      </div>
+      <div class="product-card" data-aos="flip-up" data-aos-delay="300">
+        <img src="https://productimages.withfloats.com/actual/664d7cd3b40dfa6c3bc41d48.jpg" alt="Anchors">
+        <h3>Anchors</h3>
+        <p>Heavy-duty mechanical anchors.</p>
+        <a href="Anchors.pdf" download>📄 Download Brochure</a>
+        <iframe src="https://www.youtube.com/embed/Mv-dvx1ydhI" allowfullscreen></iframe>
+      </div>
+      <div class="product-card" data-aos="flip-up" data-aos-delay="400">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwUhNMuO82HEaxVlOPLH78ZTGqpHv2Kb-b-g&s" alt="Fasteners">
+        <h3>Fasteners</h3>
+        <p>Industrial-grade screws, nuts & bolts.</p>
+        <a href="Mechanical_Fasteners.pdf" download>📄 Download Brochure</a>
+        <iframe src="https://www.youtube.com/embed/j_2zzbfmNZc" allowfullscreen></iframe>
+      </div>
+    </div>
+    <p class="more-products">For more products, visit <a href="https://rawlplug.com/global/en" target="_blank">Rawlplug Official Website</a>.</p>
+  </section>
+
+  <!-- BLOG -->
+  <section id="blog">
+    <h2>Our Blog</h2>
+    <div class="blog-grid">
+      <article class="blog-post">
+        <h3>Construction Tip 1</h3>
+        <p>Learn how to choose the right anchor for your load.</p>
+        <a href="#">Read More</a>
+      </article>
+      <article class="blog-post">
+        <h3>Product Usage Guide</h3>
+        <p>Installation guide for chemical fasteners.</p>
+        <a href="#">Read More</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- DOWNLOADS -->
+  <section id="downloads">
+    <h2>Technical Documents</h2>
+    <ul>
+      <li><a href="msds/chemical_fasteners_msds.pdf" download>Chemical Fasteners MSDS</a></li>
+      <li><a href="msds/anchors_manual.pdf" download>Anchors Installation Manual</a></li>
+    </ul>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" data-aos="fade-up">
+    <h2>What Our Clients Say</h2>
+    <div class="testimonial-slider">
+      <div class="testimonial" data-aos="fade-up" data-aos-delay="100">
+        <p>"Outstanding quality and timely delivery!"</p>
+        <strong>- Rajesh Mehta</strong>
+      </div>
+      <div class="testimonial" data-aos="fade-up" data-aos-delay="200">
+        <p>"Reliable supplier for our housing project."</p>
+        <strong>- Sneha Kapoor</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" data-aos="fade-up">
+    <h2>Request a Quote or Site Visit</h2>
+    <div class="map-container">
+      <iframe src="https://www.google.com/maps/embed?pb=<YOUR_MAP_EMBED_ID>" allowfullscreen loading="lazy"></iframe>
+    </div>
+    <form id="booking-form">
+      <input name="name" type="text" placeholder="Your Name" required>
+      <input name="email" type="email" placeholder="Your Email" required>
+      <input name="datetime" type="datetime-local" required>
+      <textarea name="notes" rows="4" placeholder="Your Requirements"></textarea>
+      <button type="submit">Submit Appointment</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Neev Infra Solutions. All rights reserved</p>
+  </footer>
+
+  <!-- FLOATING CONTACT BUTTONS -->
+  <a href="https://wa.me/919999999999" class="whatsapp-btn">💬</a>
+  <a href="tel:+919999999999" class="call-btn">📞</a>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    // AOS
+    AOS.init({ duration:1000, once:true, easing:'ease-in-out', offset:100 });
+
+    // Theme toggle
+    const btn = document.getElementById('theme-toggle');
+    btn.addEventListener('click', ()=>{
+      const theme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', theme);
+      btn.textContent = theme === 'dark' ? '☀️' : '🌙';
+    });
+
+    // Smooth scroll
+    function scrollToSection(id){document.getElementById(id).scrollIntoView({behavior:'smooth'});}
+    function toggleMenu(){document.getElementById('navLinks').classList.toggle('active');}
+
+    // Booking form
+    document.getElementById('booking-form').addEventListener('submit', e=>{
+      e.preventDefault(); const name=e.target.name.value;
+      alert(`Thank you, ${name}! Your appointment request was sent.`); e.target.reset();
+    });
+
+    // Counters
+    document.querySelectorAll('.counter').forEach(el=>{
+      const update=()=>{
+        const target=+el.getAttribute('data-target'), count=+el.innerText;
+        const step=Math.ceil(target/200);
+        if(count<target){el.innerText=count+step; setTimeout(update,10);} else el.innerText=target;
+      };
+      update();
+    });
+  </script>
+
+</body>
+</html>
